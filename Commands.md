@@ -10,3 +10,7 @@
 |  'sudo | OWNER ONLY  | `'sudo [commandname]`    |
 |  'reload | OWNER ONLY   | `'reload [commandname]`    |
 |  'updates | Show updates for the bot   | `'updates [set,clear]`    |
+
+# Configuration Vars
+1. {user} - user that joined/leaved
+2. {server} - server that they joined/left
