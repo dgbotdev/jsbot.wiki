@@ -1,0 +1,1 @@
+JSBot accounts is a feature that sticks troughout servers, for example you are in `A server`, you create and account with `'register`, and you change up the values in your account with the various `'profile help` commands. Now in `The server` you do `'profile` the values are SAVED! This is accomplished by using a database.
