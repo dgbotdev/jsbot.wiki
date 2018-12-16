@@ -1,1 +1,1 @@
-commin soon bois
+JSBot configs is a feature like most bots have, you can set a prefix, set a welcome message or leave message, and select a loging channel. What we have created is 1 command, that has command arguments that you can use. Hence why there isnt 10 commands for just 1 function! These settings are only for guild administrators, so if your guild-admins would want to change anything thats how.
